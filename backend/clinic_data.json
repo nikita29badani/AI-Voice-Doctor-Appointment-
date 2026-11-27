@@ -1,0 +1,124 @@
+{
+  "doctors": [
+    {
+      "id": "doc_1",
+      "name": "Dr. Ananya Rao",
+      "specialty": "Cardiologist",
+      "slots": {
+        "10:00 AM": true,
+        "11:30 AM": true,
+        "04:00 PM": false,
+        "05:30 PM": true
+      }
+    },
+    {
+      "id": "doc_2",
+      "name": "Dr. Vikram Sethi",
+      "specialty": "Dermatologist",
+      "slots": {
+        "09:30 AM": true,
+        "12:00 PM": true,
+        "03:00 PM": true,
+        "06:00 PM": true
+      }
+    },
+    {
+      "id": "doc_3",
+      "name": "Dr. Meera Nair",
+      "specialty": "General Physician",
+      "slots": {
+        "10:30 AM": true,
+        "01:00 PM": true,
+        "04:30 PM": true,
+        "07:00 PM": true
+      }
+    },
+    {
+      "id": "doc_4",
+      "name": "Dr. Rohan Kulkarni",
+      "specialty": "Orthopedic Surgeon",
+      "slots": {
+        "11:00 AM": true,
+        "02:00 PM": true,
+        "05:00 PM": true
+      }
+    },
+    {
+      "id": "doc_5",
+      "name": "Dr. Priya Deshmukh",
+      "specialty": "Pediatrician",
+      "slots": {
+        "09:00 AM": true,
+        "12:30 PM": true,
+        "04:00 PM": true
+      }
+    },
+    {
+      "id": "doc_6",
+      "name": "Dr. Kabir Malhotra",
+      "specialty": "Dentist",
+      "slots": {
+        "10:00 AM": true,
+        "01:30 PM": true,
+        "06:30 PM": true
+      }
+    }
+  ],
+  "appointments": [
+    {
+      "phone_number": "7987893726",
+      "doctor_name": "Dr. Vikram Sethi",
+      "specialty": "Dermatologist",
+      "time_slot": "03:00 PM",
+      "status": "Cancelled"
+    },
+    {
+      "phone_number": "7733312345",
+      "doctor_name": "Dr. Ananya Rao",
+      "specialty": "Cardiologist",
+      "time_slot": "05:30 PM",
+      "status": "Cancelled"
+    },
+    {
+      "phone_number": "7987893726",
+      "doctor_name": "Dr. Kabir Malhotra",
+      "specialty": "Dentist",
+      "time_slot": "01:30 PM",
+      "status": "Cancelled"
+    },
+    {
+      "id": "APT-BB9A9",
+      "phone_number": "9098908759",
+      "doctor_name": "Dr. Ananya Rao",
+      "specialty": "Cardiologist",
+      "date": "Today",
+      "time_slot": "04:00 PM",
+      "status": "Cancelled"
+    },
+    {
+      "id": "APT-AEC72",
+      "phone_number": "7987893726",
+      "doctor_name": "Dr. Ananya Rao",
+      "specialty": "Cardiologist",
+      "date": "Today",
+      "time_slot": "04:00 PM",
+      "status": "Confirmed"
+    },
+    {
+      "phone_number": "7987893726",
+      "doctor_name": "Dr. Ananya Rao",
+      "specialty": "Cardiologist",
+      "date": "Today",
+      "time_slot": "10:00 AM",
+      "status": "Cancelled"
+    },
+    {
+      "phone_number": "7987893726",
+      "doctor_name": "Dr. Ananya Rao",
+      "specialty": "Cardiologist",
+      "date": "Today",
+      "time_slot": "05:30 PM",
+      "status": "Cancelled"
+    }
+  ]
+}
